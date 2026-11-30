@@ -41,16 +41,16 @@
 
 <div data-importer="socials" align="left">
   <a href="https://www.instagram.com/jexncarlzzzzz/" target="_blank">
-    <img src="https://img.shields.io" height="35" alt="instagram logo" />
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" height="35" alt="instagram logo" />
   </a>
   <a href="https://twitch.tv" target="_blank">
-    <img src="https://img.shields.io" height="35" alt="twitch logo" />
+    <img src="https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white" height="35" alt="twitch logo" />
   </a>
   <a href="https://discord.gg/BUsVkCnNb" target="_blank">
-    <img src="https://img.shields.io" height="35" alt="discord logo" />
+    <img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" height="35" alt="discord logo" />
   </a>
   <a href="mailto:jeancarlorengifo152@gmail.com">
-    <img src="https://img.shields.io" height="35" alt="gmail logo" />
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="35" alt="gmail logo" />
   </a>
 </div>
 
